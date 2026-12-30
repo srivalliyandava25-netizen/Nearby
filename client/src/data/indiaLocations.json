@@ -1,0 +1,3324 @@
+{
+  "_meta": {
+    "source": "github.com/KTBsomen/Indian-state-district-json",
+    "date": "2026-12-29"
+  },
+  "states": [
+    {
+      "name": "Andaman and Nicobar Islands",
+      "districts": [
+        {
+          "name": "Nicobars",
+          "towns": []
+        },
+        {
+          "name": "North And Middle Andaman",
+          "towns": []
+        },
+        {
+          "name": "South Andamans",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Andhra Pradesh",
+      "districts": [
+        {
+          "name": "Alluri Sitharama Raju",
+          "towns": []
+        },
+        {
+          "name": "Anakapalli",
+          "towns": []
+        },
+        {
+          "name": "Ananthapuramu",
+          "towns": []
+        },
+        {
+          "name": "Annamayya",
+          "towns": []
+        },
+        {
+          "name": "Bapatla",
+          "towns": []
+        },
+        {
+          "name": "Chittoor",
+          "towns": []
+        },
+        {
+          "name": "Dr. B.R. Ambedkar Konaseema",
+          "towns": []
+        },
+        {
+          "name": "East Godavari",
+          "towns": []
+        },
+        {
+          "name": "Eluru",
+          "towns": []
+        },
+        {
+          "name": "Guntur",
+          "towns": []
+        },
+        {
+          "name": "Kakinada",
+          "towns": []
+        },
+        {
+          "name": "Krishna",
+          "towns": []
+        },
+        {
+          "name": "Kurnool",
+          "towns": []
+        },
+        {
+          "name": "Markapuram",
+          "towns": []
+        },
+        {
+          "name": "Nandyal",
+          "towns": []
+        },
+        {
+          "name": "Ntr",
+          "towns": []
+        },
+        {
+          "name": "Palnadu",
+          "towns": []
+        },
+        {
+          "name": "Parvathipuram Manyam",
+          "towns": []
+        },
+        {
+          "name": "Polavaram",
+          "towns": []
+        },
+        {
+          "name": "Prakasam",
+          "towns": []
+        },
+        {
+          "name": "Sri Potti Sriramulu Nellore",
+          "towns": []
+        },
+        {
+          "name": "Sri Sathya Sai",
+          "towns": []
+        },
+        {
+          "name": "Srikakulam",
+          "towns": []
+        },
+        {
+          "name": "Tirupati",
+          "towns": []
+        },
+        {
+          "name": "Visakhapatnam",
+          "towns": []
+        },
+        {
+          "name": "Vizianagaram",
+          "towns": []
+        },
+        {
+          "name": "West Godavari",
+          "towns": []
+        },
+        {
+          "name": "Y.S.R. Kadapa",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "districts": [
+        {
+          "name": "Anjaw",
+          "towns": []
+        },
+        {
+          "name": "Bichom",
+          "towns": []
+        },
+        {
+          "name": "Changlang",
+          "towns": []
+        },
+        {
+          "name": "Dibang Valley",
+          "towns": []
+        },
+        {
+          "name": "East Kameng",
+          "towns": []
+        },
+        {
+          "name": "East Siang",
+          "towns": []
+        },
+        {
+          "name": "Kamle",
+          "towns": []
+        },
+        {
+          "name": "Keyi Panyor",
+          "towns": []
+        },
+        {
+          "name": "Kra Daadi",
+          "towns": []
+        },
+        {
+          "name": "Kurung Kumey",
+          "towns": []
+        },
+        {
+          "name": "Leparada",
+          "towns": []
+        },
+        {
+          "name": "Lohit",
+          "towns": []
+        },
+        {
+          "name": "Longding",
+          "towns": []
+        },
+        {
+          "name": "Lower Dibang Valley",
+          "towns": []
+        },
+        {
+          "name": "Lower Siang",
+          "towns": []
+        },
+        {
+          "name": "Lower Subansiri",
+          "towns": []
+        },
+        {
+          "name": "Namsai",
+          "towns": []
+        },
+        {
+          "name": "Pakke Kessang",
+          "towns": []
+        },
+        {
+          "name": "Papum Pare",
+          "towns": []
+        },
+        {
+          "name": "Shi Yomi",
+          "towns": []
+        },
+        {
+          "name": "Siang",
+          "towns": []
+        },
+        {
+          "name": "Tawang",
+          "towns": []
+        },
+        {
+          "name": "Tirap",
+          "towns": []
+        },
+        {
+          "name": "Upper Siang",
+          "towns": []
+        },
+        {
+          "name": "Upper Subansiri",
+          "towns": []
+        },
+        {
+          "name": "West Kameng",
+          "towns": []
+        },
+        {
+          "name": "West Siang",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Assam",
+      "districts": [
+        {
+          "name": "Bajali",
+          "towns": []
+        },
+        {
+          "name": "Baksa",
+          "towns": []
+        },
+        {
+          "name": "Barpeta",
+          "towns": []
+        },
+        {
+          "name": "Biswanath",
+          "towns": []
+        },
+        {
+          "name": "Bongaigaon",
+          "towns": []
+        },
+        {
+          "name": "Cachar",
+          "towns": []
+        },
+        {
+          "name": "Charaideo",
+          "towns": []
+        },
+        {
+          "name": "Chirang",
+          "towns": []
+        },
+        {
+          "name": "Darrang",
+          "towns": []
+        },
+        {
+          "name": "Dhemaji",
+          "towns": []
+        },
+        {
+          "name": "Dhubri",
+          "towns": []
+        },
+        {
+          "name": "Dibrugarh",
+          "towns": []
+        },
+        {
+          "name": "Dima Hasao",
+          "towns": []
+        },
+        {
+          "name": "Goalpara",
+          "towns": []
+        },
+        {
+          "name": "Golaghat",
+          "towns": []
+        },
+        {
+          "name": "Hailakandi",
+          "towns": []
+        },
+        {
+          "name": "Hojai",
+          "towns": []
+        },
+        {
+          "name": "Jorhat",
+          "towns": []
+        },
+        {
+          "name": "Kamrup",
+          "towns": []
+        },
+        {
+          "name": "Kamrup Metro",
+          "towns": []
+        },
+        {
+          "name": "Karbi Anglong",
+          "towns": []
+        },
+        {
+          "name": "Kokrajhar",
+          "towns": []
+        },
+        {
+          "name": "Lakhimpur",
+          "towns": []
+        },
+        {
+          "name": "Majuli",
+          "towns": []
+        },
+        {
+          "name": "Marigaon",
+          "towns": []
+        },
+        {
+          "name": "Nagaon",
+          "towns": []
+        },
+        {
+          "name": "Nalbari",
+          "towns": []
+        },
+        {
+          "name": "Sivasagar",
+          "towns": []
+        },
+        {
+          "name": "Sonitpur",
+          "towns": []
+        },
+        {
+          "name": "South Salmara Mancachar",
+          "towns": []
+        },
+        {
+          "name": "Sribhumi",
+          "towns": []
+        },
+        {
+          "name": "Tamulpur",
+          "towns": []
+        },
+        {
+          "name": "Tinsukia",
+          "towns": []
+        },
+        {
+          "name": "Udalguri",
+          "towns": []
+        },
+        {
+          "name": "West Karbi Anglong",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Chandigarh",
+      "districts": [
+        {
+          "name": "Chandigarh",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "districts": [
+        {
+          "name": "Dadra And Nagar Haveli",
+          "towns": []
+        },
+        {
+          "name": "Daman",
+          "towns": []
+        },
+        {
+          "name": "Diu",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Delhi",
+      "districts": [
+        {
+          "name": "Central",
+          "towns": []
+        },
+        {
+          "name": "Central North",
+          "towns": []
+        },
+        {
+          "name": "East",
+          "towns": []
+        },
+        {
+          "name": "New Delhi",
+          "towns": []
+        },
+        {
+          "name": "North",
+          "towns": []
+        },
+        {
+          "name": "North East",
+          "towns": []
+        },
+        {
+          "name": "North West",
+          "towns": []
+        },
+        {
+          "name": "Old Delhi",
+          "towns": []
+        },
+        {
+          "name": "Outer North",
+          "towns": []
+        },
+        {
+          "name": "South",
+          "towns": []
+        },
+        {
+          "name": "South East",
+          "towns": []
+        },
+        {
+          "name": "South West",
+          "towns": []
+        },
+        {
+          "name": "West",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Goa",
+      "districts": [
+        {
+          "name": "Kushavati",
+          "towns": []
+        },
+        {
+          "name": "North Goa",
+          "towns": []
+        },
+        {
+          "name": "South Goa",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Bihar",
+      "districts": [
+        {
+          "name": "Araria",
+          "towns": []
+        },
+        {
+          "name": "Arwal",
+          "towns": []
+        },
+        {
+          "name": "Aurangabad",
+          "towns": []
+        },
+        {
+          "name": "Banka",
+          "towns": []
+        },
+        {
+          "name": "Begusarai",
+          "towns": []
+        },
+        {
+          "name": "Bhagalpur",
+          "towns": []
+        },
+        {
+          "name": "Bhojpur",
+          "towns": []
+        },
+        {
+          "name": "Buxar",
+          "towns": []
+        },
+        {
+          "name": "Darbhanga",
+          "towns": []
+        },
+        {
+          "name": "Gaya",
+          "towns": []
+        },
+        {
+          "name": "Gopalganj",
+          "towns": []
+        },
+        {
+          "name": "Jamui",
+          "towns": []
+        },
+        {
+          "name": "Jehanabad",
+          "towns": []
+        },
+        {
+          "name": "Kaimur (Bhabua)",
+          "towns": []
+        },
+        {
+          "name": "Katihar",
+          "towns": []
+        },
+        {
+          "name": "Khagaria",
+          "towns": []
+        },
+        {
+          "name": "Kishanganj",
+          "towns": []
+        },
+        {
+          "name": "Lakhisarai",
+          "towns": []
+        },
+        {
+          "name": "Madhepura",
+          "towns": []
+        },
+        {
+          "name": "Madhubani",
+          "towns": []
+        },
+        {
+          "name": "Munger",
+          "towns": []
+        },
+        {
+          "name": "Muzaffarpur",
+          "towns": []
+        },
+        {
+          "name": "Nalanda",
+          "towns": []
+        },
+        {
+          "name": "Nawada",
+          "towns": []
+        },
+        {
+          "name": "Pashchim Champaran",
+          "towns": []
+        },
+        {
+          "name": "Patna",
+          "towns": []
+        },
+        {
+          "name": "Purbi Champaran",
+          "towns": []
+        },
+        {
+          "name": "Purnia",
+          "towns": []
+        },
+        {
+          "name": "Rohtas",
+          "towns": []
+        },
+        {
+          "name": "Saharsa",
+          "towns": []
+        },
+        {
+          "name": "Samastipur",
+          "towns": []
+        },
+        {
+          "name": "Saran",
+          "towns": []
+        },
+        {
+          "name": "Sheikhpura",
+          "towns": []
+        },
+        {
+          "name": "Sheohar",
+          "towns": []
+        },
+        {
+          "name": "Sitamarhi",
+          "towns": []
+        },
+        {
+          "name": "Siwan",
+          "towns": []
+        },
+        {
+          "name": "Supaul",
+          "towns": []
+        },
+        {
+          "name": "Vaishali",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Chhattisgarh",
+      "districts": [
+        {
+          "name": "Balod",
+          "towns": []
+        },
+        {
+          "name": "Balodabazar-Bhatapara",
+          "towns": []
+        },
+        {
+          "name": "Balrampur-Ramanujganj",
+          "towns": []
+        },
+        {
+          "name": "Bastar",
+          "towns": []
+        },
+        {
+          "name": "Bemetara",
+          "towns": []
+        },
+        {
+          "name": "Bijapur",
+          "towns": []
+        },
+        {
+          "name": "Bilaspur",
+          "towns": []
+        },
+        {
+          "name": "Dakshin Bastar Dantewada",
+          "towns": []
+        },
+        {
+          "name": "Dhamtari",
+          "towns": []
+        },
+        {
+          "name": "Durg",
+          "towns": []
+        },
+        {
+          "name": "Gariyaband",
+          "towns": []
+        },
+        {
+          "name": "Gaurela-Pendra-Marwahi",
+          "towns": []
+        },
+        {
+          "name": "Janjgir-Champa",
+          "towns": []
+        },
+        {
+          "name": "Jashpur",
+          "towns": []
+        },
+        {
+          "name": "Kabeerdham",
+          "towns": []
+        },
+        {
+          "name": "Khairagarh-Chhuikhadan-Gandai",
+          "towns": []
+        },
+        {
+          "name": "Kondagaon",
+          "towns": []
+        },
+        {
+          "name": "Korba",
+          "towns": []
+        },
+        {
+          "name": "Korea",
+          "towns": []
+        },
+        {
+          "name": "Mahasamund",
+          "towns": []
+        },
+        {
+          "name": "Manendragarh-Chirmiri-Bharatpur(M C B)",
+          "towns": []
+        },
+        {
+          "name": "Mohla-Manpur-Ambagarh Chouki",
+          "towns": []
+        },
+        {
+          "name": "Mungeli",
+          "towns": []
+        },
+        {
+          "name": "Narayanpur",
+          "towns": []
+        },
+        {
+          "name": "Raigarh",
+          "towns": []
+        },
+        {
+          "name": "Raipur",
+          "towns": []
+        },
+        {
+          "name": "Rajnandgaon",
+          "towns": []
+        },
+        {
+          "name": "Sakti",
+          "towns": []
+        },
+        {
+          "name": "Sarangarh-Bilaigarh",
+          "towns": []
+        },
+        {
+          "name": "Sukma",
+          "towns": []
+        },
+        {
+          "name": "Surajpur",
+          "towns": []
+        },
+        {
+          "name": "Surguja",
+          "towns": []
+        },
+        {
+          "name": "Uttar Bastar Kanker",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Haryana",
+      "districts": [
+        {
+          "name": "Ambala",
+          "towns": []
+        },
+        {
+          "name": "Bhiwani",
+          "towns": []
+        },
+        {
+          "name": "Charkhi Dadri",
+          "towns": []
+        },
+        {
+          "name": "Faridabad",
+          "towns": []
+        },
+        {
+          "name": "Fatehabad",
+          "towns": []
+        },
+        {
+          "name": "Gurugram",
+          "towns": []
+        },
+        {
+          "name": "Hansi",
+          "towns": []
+        },
+        {
+          "name": "Hisar",
+          "towns": []
+        },
+        {
+          "name": "Jhajjar",
+          "towns": []
+        },
+        {
+          "name": "Jind",
+          "towns": []
+        },
+        {
+          "name": "Kaithal",
+          "towns": []
+        },
+        {
+          "name": "Karnal",
+          "towns": []
+        },
+        {
+          "name": "Kurukshetra",
+          "towns": []
+        },
+        {
+          "name": "Mahendragarh",
+          "towns": []
+        },
+        {
+          "name": "Nuh",
+          "towns": []
+        },
+        {
+          "name": "Palwal",
+          "towns": []
+        },
+        {
+          "name": "Panchkula",
+          "towns": []
+        },
+        {
+          "name": "Panipat",
+          "towns": []
+        },
+        {
+          "name": "Rewari",
+          "towns": []
+        },
+        {
+          "name": "Rohtak",
+          "towns": []
+        },
+        {
+          "name": "Sirsa",
+          "towns": []
+        },
+        {
+          "name": "Sonipat",
+          "towns": []
+        },
+        {
+          "name": "Yamunanagar",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "districts": [
+        {
+          "name": "Anantnag",
+          "towns": []
+        },
+        {
+          "name": "Bandipora",
+          "towns": []
+        },
+        {
+          "name": "Baramulla",
+          "towns": []
+        },
+        {
+          "name": "Budgam",
+          "towns": []
+        },
+        {
+          "name": "Doda",
+          "towns": []
+        },
+        {
+          "name": "Ganderbal",
+          "towns": []
+        },
+        {
+          "name": "Jammu",
+          "towns": []
+        },
+        {
+          "name": "Kathua",
+          "towns": []
+        },
+        {
+          "name": "Kishtwar",
+          "towns": []
+        },
+        {
+          "name": "Kulgam",
+          "towns": []
+        },
+        {
+          "name": "Kupwara",
+          "towns": []
+        },
+        {
+          "name": "Poonch",
+          "towns": []
+        },
+        {
+          "name": "Pulwama",
+          "towns": []
+        },
+        {
+          "name": "Rajouri",
+          "towns": []
+        },
+        {
+          "name": "Ramban",
+          "towns": []
+        },
+        {
+          "name": "Reasi",
+          "towns": []
+        },
+        {
+          "name": "Samba",
+          "towns": []
+        },
+        {
+          "name": "Shopian",
+          "towns": []
+        },
+        {
+          "name": "Srinagar",
+          "towns": []
+        },
+        {
+          "name": "Udhampur",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Gujarat",
+      "districts": [
+        {
+          "name": "Ahmedabad",
+          "towns": []
+        },
+        {
+          "name": "Amreli",
+          "towns": []
+        },
+        {
+          "name": "Anand",
+          "towns": []
+        },
+        {
+          "name": "Arvalli",
+          "towns": []
+        },
+        {
+          "name": "Banas Kantha",
+          "towns": []
+        },
+        {
+          "name": "Bharuch",
+          "towns": []
+        },
+        {
+          "name": "Bhavnagar",
+          "towns": []
+        },
+        {
+          "name": "Botad",
+          "towns": []
+        },
+        {
+          "name": "Chhotaudepur",
+          "towns": []
+        },
+        {
+          "name": "Dahod",
+          "towns": []
+        },
+        {
+          "name": "Dangs",
+          "towns": []
+        },
+        {
+          "name": "Devbhumi Dwarka",
+          "towns": []
+        },
+        {
+          "name": "Gandhinagar",
+          "towns": []
+        },
+        {
+          "name": "Gir Somnath",
+          "towns": []
+        },
+        {
+          "name": "Jamnagar",
+          "towns": []
+        },
+        {
+          "name": "Junagadh",
+          "towns": []
+        },
+        {
+          "name": "Kachchh",
+          "towns": []
+        },
+        {
+          "name": "Kheda",
+          "towns": []
+        },
+        {
+          "name": "Mahesana",
+          "towns": []
+        },
+        {
+          "name": "Mahisagar",
+          "towns": []
+        },
+        {
+          "name": "Morbi",
+          "towns": []
+        },
+        {
+          "name": "Narmada",
+          "towns": []
+        },
+        {
+          "name": "Navsari",
+          "towns": []
+        },
+        {
+          "name": "Panch Mahals",
+          "towns": []
+        },
+        {
+          "name": "Patan",
+          "towns": []
+        },
+        {
+          "name": "Porbandar",
+          "towns": []
+        },
+        {
+          "name": "Rajkot",
+          "towns": []
+        },
+        {
+          "name": "Sabar Kantha",
+          "towns": []
+        },
+        {
+          "name": "Surat",
+          "towns": []
+        },
+        {
+          "name": "Surendranagar",
+          "towns": []
+        },
+        {
+          "name": "Tapi",
+          "towns": []
+        },
+        {
+          "name": "Vadodara",
+          "towns": []
+        },
+        {
+          "name": "Valsad",
+          "towns": []
+        },
+        {
+          "name": "Vav-Tharad",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Jharkhand",
+      "districts": [
+        {
+          "name": "Bokaro",
+          "towns": []
+        },
+        {
+          "name": "Chatra",
+          "towns": []
+        },
+        {
+          "name": "Deoghar",
+          "towns": []
+        },
+        {
+          "name": "Dhanbad",
+          "towns": []
+        },
+        {
+          "name": "Dumka",
+          "towns": []
+        },
+        {
+          "name": "East Singhbum",
+          "towns": []
+        },
+        {
+          "name": "Garhwa",
+          "towns": []
+        },
+        {
+          "name": "Giridih",
+          "towns": []
+        },
+        {
+          "name": "Godda",
+          "towns": []
+        },
+        {
+          "name": "Gumla",
+          "towns": []
+        },
+        {
+          "name": "Hazaribagh",
+          "towns": []
+        },
+        {
+          "name": "Jamtara",
+          "towns": []
+        },
+        {
+          "name": "Khunti",
+          "towns": []
+        },
+        {
+          "name": "Koderma",
+          "towns": []
+        },
+        {
+          "name": "Latehar",
+          "towns": []
+        },
+        {
+          "name": "Lohardaga",
+          "towns": []
+        },
+        {
+          "name": "Pakur",
+          "towns": []
+        },
+        {
+          "name": "Palamu",
+          "towns": []
+        },
+        {
+          "name": "Ramgarh",
+          "towns": []
+        },
+        {
+          "name": "Ranchi",
+          "towns": []
+        },
+        {
+          "name": "Sahebganj",
+          "towns": []
+        },
+        {
+          "name": "Saraikela Kharsawan",
+          "towns": []
+        },
+        {
+          "name": "Simdega",
+          "towns": []
+        },
+        {
+          "name": "West Singhbhum",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Kerala",
+      "districts": [
+        {
+          "name": "Alappuzha",
+          "towns": []
+        },
+        {
+          "name": "Ernakulam",
+          "towns": []
+        },
+        {
+          "name": "Idukki",
+          "towns": []
+        },
+        {
+          "name": "Kannur",
+          "towns": []
+        },
+        {
+          "name": "Kasaragod",
+          "towns": []
+        },
+        {
+          "name": "Kollam",
+          "towns": []
+        },
+        {
+          "name": "Kottayam",
+          "towns": []
+        },
+        {
+          "name": "Kozhikode",
+          "towns": []
+        },
+        {
+          "name": "Malappuram",
+          "towns": []
+        },
+        {
+          "name": "Palakkad",
+          "towns": []
+        },
+        {
+          "name": "Pathanamthitta",
+          "towns": []
+        },
+        {
+          "name": "Thiruvananthapuram",
+          "towns": []
+        },
+        {
+          "name": "Thrissur",
+          "towns": []
+        },
+        {
+          "name": "Wayanad",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Ladakh",
+      "districts": [
+        {
+          "name": "Kargil",
+          "towns": []
+        },
+        {
+          "name": "Leh Ladakh",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Lakshadweep",
+      "districts": [
+        {
+          "name": "Lakshadweep District",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Karnataka",
+      "districts": [
+        {
+          "name": "Bagalkote",
+          "towns": []
+        },
+        {
+          "name": "Ballari",
+          "towns": []
+        },
+        {
+          "name": "Belagavi",
+          "towns": []
+        },
+        {
+          "name": "Bengaluru Rural",
+          "towns": []
+        },
+        {
+          "name": "Bengaluru South",
+          "towns": []
+        },
+        {
+          "name": "Bengaluru Urban",
+          "towns": []
+        },
+        {
+          "name": "Bidar",
+          "towns": []
+        },
+        {
+          "name": "Chamarajanagar",
+          "towns": []
+        },
+        {
+          "name": "Chikkaballapura",
+          "towns": []
+        },
+        {
+          "name": "Chikkamagaluru",
+          "towns": []
+        },
+        {
+          "name": "Chitradurga",
+          "towns": []
+        },
+        {
+          "name": "Dakshina Kannada",
+          "towns": []
+        },
+        {
+          "name": "Davanagere",
+          "towns": []
+        },
+        {
+          "name": "Dharwad",
+          "towns": []
+        },
+        {
+          "name": "Gadag",
+          "towns": []
+        },
+        {
+          "name": "Hassan",
+          "towns": []
+        },
+        {
+          "name": "Haveri",
+          "towns": []
+        },
+        {
+          "name": "Kalaburagi",
+          "towns": []
+        },
+        {
+          "name": "Kodagu",
+          "towns": []
+        },
+        {
+          "name": "Kolar",
+          "towns": []
+        },
+        {
+          "name": "Koppal",
+          "towns": []
+        },
+        {
+          "name": "Mandya",
+          "towns": []
+        },
+        {
+          "name": "Mysuru",
+          "towns": []
+        },
+        {
+          "name": "Raichur",
+          "towns": []
+        },
+        {
+          "name": "Shivamogga",
+          "towns": []
+        },
+        {
+          "name": "Tumakuru",
+          "towns": []
+        },
+        {
+          "name": "Udupi",
+          "towns": []
+        },
+        {
+          "name": "Uttara Kannada",
+          "towns": []
+        },
+        {
+          "name": "Vijayanagara",
+          "towns": []
+        },
+        {
+          "name": "Vijayapura",
+          "towns": []
+        },
+        {
+          "name": "Yadgir",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Himachal Pradesh",
+      "districts": [
+        {
+          "name": "Bilaspur",
+          "towns": []
+        },
+        {
+          "name": "Chamba",
+          "towns": []
+        },
+        {
+          "name": "Hamirpur",
+          "towns": []
+        },
+        {
+          "name": "Kangra",
+          "towns": []
+        },
+        {
+          "name": "Kinnaur",
+          "towns": []
+        },
+        {
+          "name": "Kullu",
+          "towns": []
+        },
+        {
+          "name": "Lahaul And Spiti",
+          "towns": []
+        },
+        {
+          "name": "Mandi",
+          "towns": []
+        },
+        {
+          "name": "Shimla",
+          "towns": []
+        },
+        {
+          "name": "Sirmaur",
+          "towns": []
+        },
+        {
+          "name": "Solan",
+          "towns": []
+        },
+        {
+          "name": "Una",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Manipur",
+      "districts": [
+        {
+          "name": "Bishnupur",
+          "towns": []
+        },
+        {
+          "name": "Chandel",
+          "towns": []
+        },
+        {
+          "name": "Churachandpur",
+          "towns": []
+        },
+        {
+          "name": "Imphal East",
+          "towns": []
+        },
+        {
+          "name": "Imphal West",
+          "towns": []
+        },
+        {
+          "name": "Jiribam",
+          "towns": []
+        },
+        {
+          "name": "Kakching",
+          "towns": []
+        },
+        {
+          "name": "Kamjong",
+          "towns": []
+        },
+        {
+          "name": "Kangpokpi",
+          "towns": []
+        },
+        {
+          "name": "Noney",
+          "towns": []
+        },
+        {
+          "name": "Pherzawl",
+          "towns": []
+        },
+        {
+          "name": "Senapati",
+          "towns": []
+        },
+        {
+          "name": "Tamenglong",
+          "towns": []
+        },
+        {
+          "name": "Tengnoupal",
+          "towns": []
+        },
+        {
+          "name": "Thoubal",
+          "towns": []
+        },
+        {
+          "name": "Ukhrul",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Meghalaya",
+      "districts": [
+        {
+          "name": "East Garo Hills",
+          "towns": []
+        },
+        {
+          "name": "East Jaintia Hills",
+          "towns": []
+        },
+        {
+          "name": "East Khasi Hills",
+          "towns": []
+        },
+        {
+          "name": "Eastern West Khasi Hills",
+          "towns": []
+        },
+        {
+          "name": "North Garo Hills",
+          "towns": []
+        },
+        {
+          "name": "Ri Bhoi",
+          "towns": []
+        },
+        {
+          "name": "South Garo Hills",
+          "towns": []
+        },
+        {
+          "name": "South West Garo Hills",
+          "towns": []
+        },
+        {
+          "name": "South West Khasi Hills",
+          "towns": []
+        },
+        {
+          "name": "West Garo Hills",
+          "towns": []
+        },
+        {
+          "name": "West Jaintia Hills",
+          "towns": []
+        },
+        {
+          "name": "West Khasi Hills",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Mizoram",
+      "districts": [
+        {
+          "name": "Aizawl",
+          "towns": []
+        },
+        {
+          "name": "Champhai",
+          "towns": []
+        },
+        {
+          "name": "Hnahthial",
+          "towns": []
+        },
+        {
+          "name": "Khawzawl",
+          "towns": []
+        },
+        {
+          "name": "Kolasib",
+          "towns": []
+        },
+        {
+          "name": "Lawngtlai",
+          "towns": []
+        },
+        {
+          "name": "Lunglei",
+          "towns": []
+        },
+        {
+          "name": "Mamit",
+          "towns": []
+        },
+        {
+          "name": "Saitual",
+          "towns": []
+        },
+        {
+          "name": "Serchhip",
+          "towns": []
+        },
+        {
+          "name": "Siaha",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "districts": [
+        {
+          "name": "Ahilyanagar",
+          "towns": []
+        },
+        {
+          "name": "Akola",
+          "towns": []
+        },
+        {
+          "name": "Amravati",
+          "towns": []
+        },
+        {
+          "name": "Beed",
+          "towns": []
+        },
+        {
+          "name": "Bhandara",
+          "towns": []
+        },
+        {
+          "name": "Buldhana",
+          "towns": []
+        },
+        {
+          "name": "Chandrapur",
+          "towns": []
+        },
+        {
+          "name": "Chhatrapati Sambhajinagar",
+          "towns": []
+        },
+        {
+          "name": "Dharashiv",
+          "towns": []
+        },
+        {
+          "name": "Dhule",
+          "towns": []
+        },
+        {
+          "name": "Gadchiroli",
+          "towns": []
+        },
+        {
+          "name": "Gondia",
+          "towns": []
+        },
+        {
+          "name": "Hingoli",
+          "towns": []
+        },
+        {
+          "name": "Jalgaon",
+          "towns": []
+        },
+        {
+          "name": "Jalna",
+          "towns": []
+        },
+        {
+          "name": "Kolhapur",
+          "towns": []
+        },
+        {
+          "name": "Latur",
+          "towns": []
+        },
+        {
+          "name": "Mumbai",
+          "towns": []
+        },
+        {
+          "name": "Mumbai Suburban",
+          "towns": []
+        },
+        {
+          "name": "Nagpur",
+          "towns": []
+        },
+        {
+          "name": "Nanded",
+          "towns": []
+        },
+        {
+          "name": "Nandurbar",
+          "towns": []
+        },
+        {
+          "name": "Nashik",
+          "towns": []
+        },
+        {
+          "name": "Palghar",
+          "towns": []
+        },
+        {
+          "name": "Parbhani",
+          "towns": []
+        },
+        {
+          "name": "Pune",
+          "towns": []
+        },
+        {
+          "name": "Raigad",
+          "towns": []
+        },
+        {
+          "name": "Ratnagiri",
+          "towns": []
+        },
+        {
+          "name": "Sangli",
+          "towns": []
+        },
+        {
+          "name": "Satara",
+          "towns": []
+        },
+        {
+          "name": "Sindhudurg",
+          "towns": []
+        },
+        {
+          "name": "Solapur",
+          "towns": []
+        },
+        {
+          "name": "Thane",
+          "towns": []
+        },
+        {
+          "name": "Wardha",
+          "towns": []
+        },
+        {
+          "name": "Washim",
+          "towns": []
+        },
+        {
+          "name": "Yavatmal",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Nagaland",
+      "districts": [
+        {
+          "name": "Chumoukedima",
+          "towns": []
+        },
+        {
+          "name": "Dimapur",
+          "towns": []
+        },
+        {
+          "name": "Kiphire",
+          "towns": []
+        },
+        {
+          "name": "Kohima",
+          "towns": []
+        },
+        {
+          "name": "Longleng",
+          "towns": []
+        },
+        {
+          "name": "Meluri",
+          "towns": []
+        },
+        {
+          "name": "Mokokchung",
+          "towns": []
+        },
+        {
+          "name": "Mon",
+          "towns": []
+        },
+        {
+          "name": "Niuland",
+          "towns": []
+        },
+        {
+          "name": "Noklak",
+          "towns": []
+        },
+        {
+          "name": "Peren",
+          "towns": []
+        },
+        {
+          "name": "Phek",
+          "towns": []
+        },
+        {
+          "name": "Shamator",
+          "towns": []
+        },
+        {
+          "name": "Tseminyu",
+          "towns": []
+        },
+        {
+          "name": "Tuensang",
+          "towns": []
+        },
+        {
+          "name": "Wokha",
+          "towns": []
+        },
+        {
+          "name": "Zunheboto",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Puducherry",
+      "districts": [
+        {
+          "name": "Karaikal",
+          "towns": []
+        },
+        {
+          "name": "Puducherry",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Punjab",
+      "districts": [
+        {
+          "name": "Amritsar",
+          "towns": []
+        },
+        {
+          "name": "Barnala",
+          "towns": []
+        },
+        {
+          "name": "Bathinda",
+          "towns": []
+        },
+        {
+          "name": "Faridkot",
+          "towns": []
+        },
+        {
+          "name": "Fatehgarh Sahib",
+          "towns": []
+        },
+        {
+          "name": "Fazilka",
+          "towns": []
+        },
+        {
+          "name": "Ferozepur",
+          "towns": []
+        },
+        {
+          "name": "Gurdaspur",
+          "towns": []
+        },
+        {
+          "name": "Hoshiarpur",
+          "towns": []
+        },
+        {
+          "name": "Jalandhar",
+          "towns": []
+        },
+        {
+          "name": "Kapurthala",
+          "towns": []
+        },
+        {
+          "name": "Ludhiana",
+          "towns": []
+        },
+        {
+          "name": "Malerkotla",
+          "towns": []
+        },
+        {
+          "name": "Mansa",
+          "towns": []
+        },
+        {
+          "name": "Moga",
+          "towns": []
+        },
+        {
+          "name": "Pathankot",
+          "towns": []
+        },
+        {
+          "name": "Patiala",
+          "towns": []
+        },
+        {
+          "name": "Rupnagar",
+          "towns": []
+        },
+        {
+          "name": "S.A.S Nagar",
+          "towns": []
+        },
+        {
+          "name": "Sangrur",
+          "towns": []
+        },
+        {
+          "name": "Shahid Bhagat Singh Nagar",
+          "towns": []
+        },
+        {
+          "name": "Sri Muktsar Sahib",
+          "towns": []
+        },
+        {
+          "name": "Tarn Taran",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Madhya Pradesh",
+      "districts": [
+        {
+          "name": "Agar-Malwa",
+          "towns": []
+        },
+        {
+          "name": "Alirajpur",
+          "towns": []
+        },
+        {
+          "name": "Anuppur",
+          "towns": []
+        },
+        {
+          "name": "Ashoknagar",
+          "towns": []
+        },
+        {
+          "name": "Balaghat",
+          "towns": []
+        },
+        {
+          "name": "Barwani",
+          "towns": []
+        },
+        {
+          "name": "Betul",
+          "towns": []
+        },
+        {
+          "name": "Bhind",
+          "towns": []
+        },
+        {
+          "name": "Bhopal",
+          "towns": []
+        },
+        {
+          "name": "Burhanpur",
+          "towns": []
+        },
+        {
+          "name": "Chhatarpur",
+          "towns": []
+        },
+        {
+          "name": "Chhindwara",
+          "towns": []
+        },
+        {
+          "name": "Damoh",
+          "towns": []
+        },
+        {
+          "name": "Datia",
+          "towns": []
+        },
+        {
+          "name": "Dewas",
+          "towns": []
+        },
+        {
+          "name": "Dhar",
+          "towns": []
+        },
+        {
+          "name": "Dindori",
+          "towns": []
+        },
+        {
+          "name": "Guna",
+          "towns": []
+        },
+        {
+          "name": "Gwalior",
+          "towns": []
+        },
+        {
+          "name": "Harda",
+          "towns": []
+        },
+        {
+          "name": "Indore",
+          "towns": []
+        },
+        {
+          "name": "Jabalpur",
+          "towns": []
+        },
+        {
+          "name": "Jhabua",
+          "towns": []
+        },
+        {
+          "name": "Katni",
+          "towns": []
+        },
+        {
+          "name": "Khandwa (East Nimar)",
+          "towns": []
+        },
+        {
+          "name": "Khargone (West Nimar)",
+          "towns": []
+        },
+        {
+          "name": "MAUGANJ",
+          "towns": []
+        },
+        {
+          "name": "Maihar",
+          "towns": []
+        },
+        {
+          "name": "Mandla",
+          "towns": []
+        },
+        {
+          "name": "Mandsaur",
+          "towns": []
+        },
+        {
+          "name": "Morena",
+          "towns": []
+        },
+        {
+          "name": "Narmadapuram",
+          "towns": []
+        },
+        {
+          "name": "Narsimhapur",
+          "towns": []
+        },
+        {
+          "name": "Neemuch",
+          "towns": []
+        },
+        {
+          "name": "Niwari",
+          "towns": []
+        },
+        {
+          "name": "Pandhurna",
+          "towns": []
+        },
+        {
+          "name": "Panna",
+          "towns": []
+        },
+        {
+          "name": "Raisen",
+          "towns": []
+        },
+        {
+          "name": "Rajgarh",
+          "towns": []
+        },
+        {
+          "name": "Ratlam",
+          "towns": []
+        },
+        {
+          "name": "Rewa",
+          "towns": []
+        },
+        {
+          "name": "Sagar",
+          "towns": []
+        },
+        {
+          "name": "Satna",
+          "towns": []
+        },
+        {
+          "name": "Sehore",
+          "towns": []
+        },
+        {
+          "name": "Seoni",
+          "towns": []
+        },
+        {
+          "name": "Shahdol",
+          "towns": []
+        },
+        {
+          "name": "Shajapur",
+          "towns": []
+        },
+        {
+          "name": "Sheopur",
+          "towns": []
+        },
+        {
+          "name": "Shivpuri",
+          "towns": []
+        },
+        {
+          "name": "Sidhi",
+          "towns": []
+        },
+        {
+          "name": "Singrauli",
+          "towns": []
+        },
+        {
+          "name": "Tikamgarh",
+          "towns": []
+        },
+        {
+          "name": "Ujjain",
+          "towns": []
+        },
+        {
+          "name": "Umaria",
+          "towns": []
+        },
+        {
+          "name": "Vidisha",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Odisha",
+      "districts": [
+        {
+          "name": "Anugola",
+          "towns": []
+        },
+        {
+          "name": "Balangir",
+          "towns": []
+        },
+        {
+          "name": "Baleshwar",
+          "towns": []
+        },
+        {
+          "name": "Baragada",
+          "towns": []
+        },
+        {
+          "name": "Bhadrak",
+          "towns": []
+        },
+        {
+          "name": "Boudh",
+          "towns": []
+        },
+        {
+          "name": "Debagada",
+          "towns": []
+        },
+        {
+          "name": "Dhenkanal",
+          "towns": []
+        },
+        {
+          "name": "Gajapati",
+          "towns": []
+        },
+        {
+          "name": "Ganjam",
+          "towns": []
+        },
+        {
+          "name": "Jagatsinghapur",
+          "towns": []
+        },
+        {
+          "name": "Jajpur",
+          "towns": []
+        },
+        {
+          "name": "Jharsuguda",
+          "towns": []
+        },
+        {
+          "name": "Kalahandi",
+          "towns": []
+        },
+        {
+          "name": "Kandhamala",
+          "towns": []
+        },
+        {
+          "name": "Kataka",
+          "towns": []
+        },
+        {
+          "name": "Kendrapada",
+          "towns": []
+        },
+        {
+          "name": "Kendujhar",
+          "towns": []
+        },
+        {
+          "name": "Khordha",
+          "towns": []
+        },
+        {
+          "name": "Koraput",
+          "towns": []
+        },
+        {
+          "name": "Malkangiri",
+          "towns": []
+        },
+        {
+          "name": "Mayurbhanj",
+          "towns": []
+        },
+        {
+          "name": "Nabarangpur",
+          "towns": []
+        },
+        {
+          "name": "Nayagada",
+          "towns": []
+        },
+        {
+          "name": "Nuapada",
+          "towns": []
+        },
+        {
+          "name": "Puri",
+          "towns": []
+        },
+        {
+          "name": "Rayagada",
+          "towns": []
+        },
+        {
+          "name": "Sambalpur",
+          "towns": []
+        },
+        {
+          "name": "Subarnapur",
+          "towns": []
+        },
+        {
+          "name": "Sundaragada",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Sikkim",
+      "districts": [
+        {
+          "name": "Gangtok",
+          "towns": []
+        },
+        {
+          "name": "Gyalshing",
+          "towns": []
+        },
+        {
+          "name": "Mangan",
+          "towns": []
+        },
+        {
+          "name": "Namchi",
+          "towns": []
+        },
+        {
+          "name": "Pakyong",
+          "towns": []
+        },
+        {
+          "name": "Soreng",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Telangana",
+      "districts": [
+        {
+          "name": "Adilabad",
+          "towns": []
+        },
+        {
+          "name": "Bhadradri Kothagudem",
+          "towns": []
+        },
+        {
+          "name": "Hanumakonda",
+          "towns": []
+        },
+        {
+          "name": "Hyderabad",
+          "towns": []
+        },
+        {
+          "name": "Jagitial",
+          "towns": []
+        },
+        {
+          "name": "Jangoan",
+          "towns": []
+        },
+        {
+          "name": "Jayashankar Bhupalapally",
+          "towns": []
+        },
+        {
+          "name": "Jogulamba Gadwal",
+          "towns": []
+        },
+        {
+          "name": "Kamareddy",
+          "towns": []
+        },
+        {
+          "name": "Karimnagar",
+          "towns": []
+        },
+        {
+          "name": "Khammam",
+          "towns": []
+        },
+        {
+          "name": "Kumuram Bheem Asifabad",
+          "towns": []
+        },
+        {
+          "name": "Mahabubabad",
+          "towns": []
+        },
+        {
+          "name": "Mahabubnagar",
+          "towns": []
+        },
+        {
+          "name": "Mancherial",
+          "towns": []
+        },
+        {
+          "name": "Medak",
+          "towns": []
+        },
+        {
+          "name": "Medchal Malkajgiri",
+          "towns": []
+        },
+        {
+          "name": "Mulugu",
+          "towns": []
+        },
+        {
+          "name": "Nagarkurnool",
+          "towns": []
+        },
+        {
+          "name": "Nalgonda",
+          "towns": []
+        },
+        {
+          "name": "Narayanpet",
+          "towns": []
+        },
+        {
+          "name": "Nirmal",
+          "towns": []
+        },
+        {
+          "name": "Nizamabad",
+          "towns": []
+        },
+        {
+          "name": "Peddapalli",
+          "towns": []
+        },
+        {
+          "name": "Rajanna Sircilla",
+          "towns": []
+        },
+        {
+          "name": "Ranga Reddy",
+          "towns": []
+        },
+        {
+          "name": "Sangareddy",
+          "towns": []
+        },
+        {
+          "name": "Siddipet",
+          "towns": []
+        },
+        {
+          "name": "Suryapet",
+          "towns": []
+        },
+        {
+          "name": "Vikarabad",
+          "towns": []
+        },
+        {
+          "name": "Wanaparthy",
+          "towns": []
+        },
+        {
+          "name": "Warangal",
+          "towns": []
+        },
+        {
+          "name": "Yadadri Bhuvanagiri",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Tripura",
+      "districts": [
+        {
+          "name": "Dhalai",
+          "towns": []
+        },
+        {
+          "name": "Gomati",
+          "towns": []
+        },
+        {
+          "name": "Khowai",
+          "towns": []
+        },
+        {
+          "name": "North Tripura",
+          "towns": []
+        },
+        {
+          "name": "Sepahijala",
+          "towns": []
+        },
+        {
+          "name": "South Tripura",
+          "towns": []
+        },
+        {
+          "name": "Unakoti",
+          "towns": []
+        },
+        {
+          "name": "West Tripura",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "districts": [
+        {
+          "name": "Ajmer",
+          "towns": []
+        },
+        {
+          "name": "Alwar",
+          "towns": []
+        },
+        {
+          "name": "Balotra",
+          "towns": []
+        },
+        {
+          "name": "Banswara",
+          "towns": []
+        },
+        {
+          "name": "Baran",
+          "towns": []
+        },
+        {
+          "name": "Barmer",
+          "towns": []
+        },
+        {
+          "name": "Beawar",
+          "towns": []
+        },
+        {
+          "name": "Bharatpur",
+          "towns": []
+        },
+        {
+          "name": "Bhilwara",
+          "towns": []
+        },
+        {
+          "name": "Bikaner",
+          "towns": []
+        },
+        {
+          "name": "Bundi",
+          "towns": []
+        },
+        {
+          "name": "Chittorgarh",
+          "towns": []
+        },
+        {
+          "name": "Churu",
+          "towns": []
+        },
+        {
+          "name": "Dausa",
+          "towns": []
+        },
+        {
+          "name": "Deeg",
+          "towns": []
+        },
+        {
+          "name": "Dholpur",
+          "towns": []
+        },
+        {
+          "name": "Didwana-Kuchaman",
+          "towns": []
+        },
+        {
+          "name": "Dungarpur",
+          "towns": []
+        },
+        {
+          "name": "Ganganagar",
+          "towns": []
+        },
+        {
+          "name": "Hanumangarh",
+          "towns": []
+        },
+        {
+          "name": "Jaipur",
+          "towns": []
+        },
+        {
+          "name": "Jaisalmer",
+          "towns": []
+        },
+        {
+          "name": "Jalore",
+          "towns": []
+        },
+        {
+          "name": "Jhalawar",
+          "towns": []
+        },
+        {
+          "name": "Jhunjhunu",
+          "towns": []
+        },
+        {
+          "name": "Jodhpur",
+          "towns": []
+        },
+        {
+          "name": "Karauli",
+          "towns": []
+        },
+        {
+          "name": "Khairthal-Tijara",
+          "towns": []
+        },
+        {
+          "name": "Kota",
+          "towns": []
+        },
+        {
+          "name": "Kotputli-Behror",
+          "towns": []
+        },
+        {
+          "name": "Nagaur",
+          "towns": []
+        },
+        {
+          "name": "Pali",
+          "towns": []
+        },
+        {
+          "name": "Phalodi",
+          "towns": []
+        },
+        {
+          "name": "Pratapgarh",
+          "towns": []
+        },
+        {
+          "name": "Rajsamand",
+          "towns": []
+        },
+        {
+          "name": "Salumbar",
+          "towns": []
+        },
+        {
+          "name": "Sawai Madhopur",
+          "towns": []
+        },
+        {
+          "name": "Sikar",
+          "towns": []
+        },
+        {
+          "name": "Sirohi",
+          "towns": []
+        },
+        {
+          "name": "Tonk",
+          "towns": []
+        },
+        {
+          "name": "Udaipur",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Uttarakhand",
+      "districts": [
+        {
+          "name": "Almora",
+          "towns": []
+        },
+        {
+          "name": "Bageshwar",
+          "towns": []
+        },
+        {
+          "name": "Chamoli",
+          "towns": []
+        },
+        {
+          "name": "Champawat",
+          "towns": []
+        },
+        {
+          "name": "Dehradun",
+          "towns": []
+        },
+        {
+          "name": "Haridwar",
+          "towns": []
+        },
+        {
+          "name": "Nainital",
+          "towns": []
+        },
+        {
+          "name": "Pauri Garhwal",
+          "towns": []
+        },
+        {
+          "name": "Pithoragarh",
+          "towns": []
+        },
+        {
+          "name": "Rudraprayag",
+          "towns": []
+        },
+        {
+          "name": "Tehri Garhwal",
+          "towns": []
+        },
+        {
+          "name": "Udham Singh Nagar",
+          "towns": []
+        },
+        {
+          "name": "Uttarkashi",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "districts": [
+        {
+          "name": "Ariyalur",
+          "towns": []
+        },
+        {
+          "name": "Chengalpattu",
+          "towns": []
+        },
+        {
+          "name": "Chennai",
+          "towns": []
+        },
+        {
+          "name": "Coimbatore",
+          "towns": []
+        },
+        {
+          "name": "Cuddalore",
+          "towns": []
+        },
+        {
+          "name": "Dharmapuri",
+          "towns": []
+        },
+        {
+          "name": "Dindigul",
+          "towns": []
+        },
+        {
+          "name": "Erode",
+          "towns": []
+        },
+        {
+          "name": "Kallakurichi",
+          "towns": []
+        },
+        {
+          "name": "Kancheepuram",
+          "towns": []
+        },
+        {
+          "name": "Kanniyakumari",
+          "towns": []
+        },
+        {
+          "name": "Karur",
+          "towns": []
+        },
+        {
+          "name": "Krishnagiri",
+          "towns": []
+        },
+        {
+          "name": "Madurai",
+          "towns": []
+        },
+        {
+          "name": "Mayiladuthurai",
+          "towns": []
+        },
+        {
+          "name": "Nagapattinam",
+          "towns": []
+        },
+        {
+          "name": "Namakkal",
+          "towns": []
+        },
+        {
+          "name": "Perambalur",
+          "towns": []
+        },
+        {
+          "name": "Pudukkottai",
+          "towns": []
+        },
+        {
+          "name": "Ramanathapuram",
+          "towns": []
+        },
+        {
+          "name": "Ranipet",
+          "towns": []
+        },
+        {
+          "name": "Salem",
+          "towns": []
+        },
+        {
+          "name": "Sivaganga",
+          "towns": []
+        },
+        {
+          "name": "Tenkasi",
+          "towns": []
+        },
+        {
+          "name": "Thanjavur",
+          "towns": []
+        },
+        {
+          "name": "The Nilgiris",
+          "towns": []
+        },
+        {
+          "name": "Theni",
+          "towns": []
+        },
+        {
+          "name": "Thiruvallur",
+          "towns": []
+        },
+        {
+          "name": "Thiruvarur",
+          "towns": []
+        },
+        {
+          "name": "Thoothukkudi",
+          "towns": []
+        },
+        {
+          "name": "Tiruchirappalli",
+          "towns": []
+        },
+        {
+          "name": "Tirunelveli",
+          "towns": []
+        },
+        {
+          "name": "Tirupathur",
+          "towns": []
+        },
+        {
+          "name": "Tiruppur",
+          "towns": []
+        },
+        {
+          "name": "Tiruvannamalai",
+          "towns": []
+        },
+        {
+          "name": "Vellore",
+          "towns": []
+        },
+        {
+          "name": "Viluppuram",
+          "towns": []
+        },
+        {
+          "name": "Virudhunagar",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "West Bengal",
+      "districts": [
+        {
+          "name": "Alipurduar",
+          "towns": []
+        },
+        {
+          "name": "Bankura",
+          "towns": []
+        },
+        {
+          "name": "Birbhum",
+          "towns": []
+        },
+        {
+          "name": "Cooch Behar",
+          "towns": []
+        },
+        {
+          "name": "Dakshin Dinajpur",
+          "towns": []
+        },
+        {
+          "name": "Darjeeling",
+          "towns": []
+        },
+        {
+          "name": "Hooghly",
+          "towns": []
+        },
+        {
+          "name": "Howrah",
+          "towns": []
+        },
+        {
+          "name": "Jalpaiguri",
+          "towns": []
+        },
+        {
+          "name": "Jhargram",
+          "towns": []
+        },
+        {
+          "name": "Kalimpong",
+          "towns": []
+        },
+        {
+          "name": "Kolkata",
+          "towns": []
+        },
+        {
+          "name": "Malda",
+          "towns": []
+        },
+        {
+          "name": "Murshidabad",
+          "towns": []
+        },
+        {
+          "name": "Nadia",
+          "towns": []
+        },
+        {
+          "name": "North 24 Parganas",
+          "towns": []
+        },
+        {
+          "name": "Paschim Bardhaman",
+          "towns": []
+        },
+        {
+          "name": "Paschim Medinipur",
+          "towns": []
+        },
+        {
+          "name": "Purba Bardhaman",
+          "towns": []
+        },
+        {
+          "name": "Purba Medinipur",
+          "towns": []
+        },
+        {
+          "name": "Purulia",
+          "towns": []
+        },
+        {
+          "name": "South 24 Parganas",
+          "towns": []
+        },
+        {
+          "name": "Uttar Dinajpur",
+          "towns": []
+        }
+      ]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "districts": [
+        {
+          "name": "Agra",
+          "towns": []
+        },
+        {
+          "name": "Aligarh",
+          "towns": []
+        },
+        {
+          "name": "Ambedkar Nagar",
+          "towns": []
+        },
+        {
+          "name": "Amethi",
+          "towns": []
+        },
+        {
+          "name": "Amroha",
+          "towns": []
+        },
+        {
+          "name": "Auraiya",
+          "towns": []
+        },
+        {
+          "name": "Ayodhya",
+          "towns": []
+        },
+        {
+          "name": "Azamgarh",
+          "towns": []
+        },
+        {
+          "name": "Baghpat",
+          "towns": []
+        },
+        {
+          "name": "Bahraich",
+          "towns": []
+        },
+        {
+          "name": "Ballia",
+          "towns": []
+        },
+        {
+          "name": "Balrampur",
+          "towns": []
+        },
+        {
+          "name": "Banda",
+          "towns": []
+        },
+        {
+          "name": "Bara Banki",
+          "towns": []
+        },
+        {
+          "name": "Bareilly",
+          "towns": []
+        },
+        {
+          "name": "Basti",
+          "towns": []
+        },
+        {
+          "name": "Bhadohi",
+          "towns": []
+        },
+        {
+          "name": "Bijnor",
+          "towns": []
+        },
+        {
+          "name": "Budaun",
+          "towns": []
+        },
+        {
+          "name": "Bulandshahr",
+          "towns": []
+        },
+        {
+          "name": "Chandauli",
+          "towns": []
+        },
+        {
+          "name": "Chitrakoot",
+          "towns": []
+        },
+        {
+          "name": "Deoria",
+          "towns": []
+        },
+        {
+          "name": "Etah",
+          "towns": []
+        },
+        {
+          "name": "Etawah",
+          "towns": []
+        },
+        {
+          "name": "Farrukhabad",
+          "towns": []
+        },
+        {
+          "name": "Fatehpur",
+          "towns": []
+        },
+        {
+          "name": "Firozabad",
+          "towns": []
+        },
+        {
+          "name": "Gautam Buddha Nagar",
+          "towns": []
+        },
+        {
+          "name": "Ghaziabad",
+          "towns": []
+        },
+        {
+          "name": "Ghazipur",
+          "towns": []
+        },
+        {
+          "name": "Gonda",
+          "towns": []
+        },
+        {
+          "name": "Gorakhpur",
+          "towns": []
+        },
+        {
+          "name": "Hamirpur",
+          "towns": []
+        },
+        {
+          "name": "Hapur",
+          "towns": []
+        },
+        {
+          "name": "Hardoi",
+          "towns": []
+        },
+        {
+          "name": "Hathras",
+          "towns": []
+        },
+        {
+          "name": "Jalaun",
+          "towns": []
+        },
+        {
+          "name": "Jaunpur",
+          "towns": []
+        },
+        {
+          "name": "Jhansi",
+          "towns": []
+        },
+        {
+          "name": "Kannauj",
+          "towns": []
+        },
+        {
+          "name": "Kanpur Dehat",
+          "towns": []
+        },
+        {
+          "name": "Kanpur Nagar",
+          "towns": []
+        },
+        {
+          "name": "Kasganj",
+          "towns": []
+        },
+        {
+          "name": "Kaushambi",
+          "towns": []
+        },
+        {
+          "name": "Kheri",
+          "towns": []
+        },
+        {
+          "name": "Kushinagar",
+          "towns": []
+        },
+        {
+          "name": "Lalitpur",
+          "towns": []
+        },
+        {
+          "name": "Lucknow",
+          "towns": []
+        },
+        {
+          "name": "Mahoba",
+          "towns": []
+        },
+        {
+          "name": "Mahrajganj",
+          "towns": []
+        },
+        {
+          "name": "Mainpuri",
+          "towns": []
+        },
+        {
+          "name": "Mathura",
+          "towns": []
+        },
+        {
+          "name": "Mau",
+          "towns": []
+        },
+        {
+          "name": "Meerut",
+          "towns": []
+        },
+        {
+          "name": "Mirzapur",
+          "towns": []
+        },
+        {
+          "name": "Moradabad",
+          "towns": []
+        },
+        {
+          "name": "Muzaffarnagar",
+          "towns": []
+        },
+        {
+          "name": "Pilibhit",
+          "towns": []
+        },
+        {
+          "name": "Pratapgarh",
+          "towns": []
+        },
+        {
+          "name": "Prayagraj",
+          "towns": []
+        },
+        {
+          "name": "Rae Bareli",
+          "towns": []
+        },
+        {
+          "name": "Rampur",
+          "towns": []
+        },
+        {
+          "name": "Saharanpur",
+          "towns": []
+        },
+        {
+          "name": "Sambhal",
+          "towns": []
+        },
+        {
+          "name": "Sant Kabir Nagar",
+          "towns": []
+        },
+        {
+          "name": "Shahjahanpur",
+          "towns": []
+        },
+        {
+          "name": "Shamli",
+          "towns": []
+        },
+        {
+          "name": "Shrawasti",
+          "towns": []
+        },
+        {
+          "name": "Siddharthnagar",
+          "towns": []
+        },
+        {
+          "name": "Sitapur",
+          "towns": []
+        },
+        {
+          "name": "Sonbhadra",
+          "towns": []
+        },
+        {
+          "name": "Sultanpur",
+          "towns": []
+        },
+        {
+          "name": "Unnao",
+          "towns": []
+        },
+        {
+          "name": "Varanasi",
+          "towns": []
+        }
+      ]
+    }
+  ]
+}
