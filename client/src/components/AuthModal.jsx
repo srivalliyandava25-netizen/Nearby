@@ -1,3 +1,4 @@
+import { apiFetch } from "../api.js";
 import { useEffect, useState } from "react";
 import { X } from "lucide-react";
 import Button from "./ui/Button.jsx";
@@ -72,7 +73,7 @@ export default function AuthModal({
         ? { name: name.trim(), email: email.trim(), password }
         : { email: email.trim(), password };
 
-      const res = await fetch(endpoint, {
+      const res = await apiFetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(body),

@@ -1,3 +1,4 @@
+import { apiFetch } from "./api.js";
 import { useEffect, useState } from "react";
 import { Building2, MapPin } from "lucide-react";
 import Card from "./components/ui/Card.jsx";
@@ -40,7 +41,7 @@ export default function StaySuggestions({ token, trip }) {
       lng: String(trip.venueLng),
     });
 
-    fetch(`/api/stays?${params.toString()}`, {
+    apiFetch(`/api/stays?${params.toString()}`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => (res.ok ? res.json() : Promise.reject()))

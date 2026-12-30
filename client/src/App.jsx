@@ -1,3 +1,4 @@
+import { apiFetch } from "./api.js";
 import { useEffect, useState } from "react";
 import { MapPin, Clock, Menu, X } from "lucide-react";
 import Button from "./components/ui/Button.jsx";
@@ -85,7 +86,7 @@ export default function App() {
       return;
     }
 
-    fetch("/api/auth/me", {
+    apiFetch("/api/auth/me", {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => (res.ok ? res.json() : Promise.reject()))
@@ -112,7 +113,7 @@ export default function App() {
 
     setTripsLoading(true);
     setTripsError("");
-    fetch("/api/trips", {
+    apiFetch("/api/trips", {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => (res.ok ? res.json() : Promise.reject()))
@@ -156,7 +157,7 @@ export default function App() {
   async function handleLogout() {
     const token = localStorage.getItem(TOKEN_KEY);
     try {
-      await fetch("/api/auth/logout", {
+      await apiFetch("/api/auth/logout", {
         method: "POST",
         headers: token ? { Authorization: `Bearer ${token}` } : {},
       });

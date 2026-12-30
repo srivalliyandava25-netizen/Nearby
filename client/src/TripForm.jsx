@@ -1,3 +1,4 @@
+import { apiFetch } from "./api.js";
 import { useEffect, useState } from "react";
 import {
   Briefcase,
@@ -173,7 +174,7 @@ export default function TripForm({
       district,
     });
 
-    fetch(`/api/towns?${params.toString()}`, {
+    apiFetch(`/api/towns?${params.toString()}`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => (res.ok ? res.json() : Promise.reject()))
@@ -205,7 +206,7 @@ export default function TripForm({
         search: destinationSearch.trim(),
         offset: String(offset),
       });
-      const res = await fetch(`/api/destinations?${params.toString()}`, {
+      const res = await apiFetch(`/api/destinations?${params.toString()}`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = await res.json();
@@ -336,7 +337,7 @@ export default function TripForm({
     try {
       const body = new FormData();
       body.append("file", uploadFile);
-      const res = await fetch("/api/trip-documents/extract", {
+      const res = await apiFetch("/api/trip-documents/extract", {
         method: "POST",
         headers: { Authorization: `Bearer ${token}` },
         body,
@@ -389,7 +390,7 @@ export default function TripForm({
     setLocationConfirmed(false);
 
     try {
-      const res = await fetch("/api/geocode", {
+      const res = await apiFetch("/api/geocode", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -577,7 +578,7 @@ export default function TripForm({
     setSubmitting(true);
 
     try {
-      const res = await fetch("/api/trips", {
+      const res = await apiFetch("/api/trips", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

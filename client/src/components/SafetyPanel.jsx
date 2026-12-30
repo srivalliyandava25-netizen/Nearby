@@ -1,3 +1,4 @@
+import { apiFetch } from "../api.js";
 import { useEffect, useState } from "react";
 import { Shield, Hospital, PhoneCall } from "lucide-react";
 import Card from "./ui/Card.jsx";
@@ -22,7 +23,7 @@ export default function SafetyPanel({ token, trip }) {
       lng: String(trip.venueLng),
     });
 
-    fetch(`/api/safety?${params.toString()}`, {
+    apiFetch(`/api/safety?${params.toString()}`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => (res.ok ? res.json() : Promise.reject()))

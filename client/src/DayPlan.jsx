@@ -1,3 +1,4 @@
+import { apiFetch } from "./api.js";
 import { useEffect, useState } from "react";
 import {
   CalendarClock,
@@ -56,7 +57,7 @@ export default function DayPlan({ token, trip, onTripUpdated }) {
     setError("");
     setLoadingSaved(true);
 
-    fetch(`/api/plan/${trip._id}`, {
+    apiFetch(`/api/plan/${trip._id}`, {
       headers: { Authorization: `Bearer ${token}` },
     })
       .then((res) => (res.ok ? res.json() : Promise.reject()))
@@ -71,7 +72,7 @@ export default function DayPlan({ token, trip, onTripUpdated }) {
     setLoading(true);
     setError("");
     try {
-      const res = await fetch("/api/plan", {
+      const res = await apiFetch("/api/plan", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -110,7 +111,7 @@ export default function DayPlan({ token, trip, onTripUpdated }) {
 
     setLoading(true);
     try {
-      const res = await fetch(`/api/trips/${trip._id}`, {
+      const res = await apiFetch(`/api/trips/${trip._id}`, {
         method: "PATCH",
         headers: {
           "Content-Type": "application/json",
